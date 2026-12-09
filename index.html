@@ -84,7 +84,25 @@
     <link rel="preconnect" href="https://fonts.bunny.net/">
     <link href="https://fonts.bunny.net/css?family=space-grotesk:400,500,600,700,800|dm-mono:400,500" rel="stylesheet">
 <noscript>
-<style>.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}</style>
+<style>.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}
+/* ── BLOG TEASER (neuer Artikel) ── */
+.nav-new{display:inline-block;margin-left:7px;padding:2px 7px;border-radius:20px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1.5px;font-weight:700;color:#06d6c7;background:rgba(6,214,199,.12);border:1px solid rgba(6,214,199,.3);vertical-align:middle;line-height:1.4}
+.blog-teaser-sec{padding:0 40px 70px;background:var(--ink2)}
+.blog-teaser{display:grid;grid-template-columns:300px 1fr;gap:0;max-width:1100px;margin:0 auto;border:1px solid var(--bd);border-radius:20px;overflow:hidden;background:linear-gradient(135deg,rgba(109,40,217,.10),rgba(14,165,233,.06));text-decoration:none;color:var(--text);transition:transform .3s,border-color .3s}
+.blog-teaser:hover{transform:translateY(-3px);border-color:rgba(139,92,246,.45)}
+.blog-teaser img{width:100%;height:100%;min-height:170px;object-fit:cover;display:block}
+.blog-teaser-body{padding:28px 32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.blog-teaser-body .eyebrow{margin-bottom:0}
+.blog-teaser-title{font-family:'Space Age',sans-serif;font-size:clamp(18px,2.4vw,24px);line-height:1.25}
+.blog-teaser-text{font-size:14px;color:var(--mu);line-height:1.65}
+.blog-teaser-link{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--sl);text-transform:uppercase;margin-top:4px}
+@media(max-width:768px){
+  .blog-teaser-sec{padding:0 20px 48px}
+  .blog-teaser{grid-template-columns:1fr}
+  .blog-teaser img{height:150px;min-height:0}
+  .blog-teaser-body{padding:20px 22px}
+}
+</style>
 </noscript>
 </head>
 <body>
@@ -1057,7 +1075,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
   <ul class="nav-links">
     <li><a href="https://www.skyvai.de/leistungen.html">Leistungen</a></li>
     <li><a href="https://www.skyvai.de/erstehilfe.html">Erste Hilfe App</a></li>
-    <li><a href="https://www.skyvai.de/blog.html">Blog</a></li>
+    <li><a href="https://www.skyvai.de/blog.html">Blog<span class="nav-new">NEU</span></a></li>
     <li><a href="https://www.skyvai.de/impressum.html">Impressum</a></li>
     <li><a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="nav-cta">Erstgespräch buchen</a></li>
   </ul>
@@ -1068,7 +1086,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
 <div class="nav-mobile" id="nav-mobile">
   <a href="https://www.skyvai.de/leistungen.html">Leistungen</a>
   <a href="https://www.skyvai.de/erstehilfe.html">Erste Hilfe App</a>
-  <a href="https://www.skyvai.de/blog.html">Blog</a>
+  <a href="https://www.skyvai.de/blog.html">Blog<span class="nav-new">NEU</span></a>
   <a href="https://www.skyvai.de/impressum.html">Impressum</a>
   <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="nav-cta">Erstgespräch buchen</a>
 </div>
@@ -1394,6 +1412,19 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
       </div>
     </div>
   </div>
+</section>
+
+<!-- ══ BLOG-TEASER ════════════════════════════ -->
+<section class="blog-teaser-sec">
+  <a class="blog-teaser" href="https://www.skyvai.de/blog-e-rechnung-ohne-stress-nrw.html">
+    <img src="https://www.skyvai.de/images/1-e-rechnung-hero.jpg" width="1400" height="788" alt="Büroschreibtisch mit Laptop und Stapel Papierrechnungen im Abendlicht" loading="lazy">
+    <div class="blog-teaser-body">
+      <span class="eyebrow">Neu im Blog · Dezember 2026</span>
+      <div class="blog-teaser-title">E-Rechnung ohne Stress: Was KMU in NRW jetzt wissen müssen</div>
+      <div class="blog-teaser-text">Wer muss was bis wann? Fristen, Formate und Praxisschritte, mit Quellen vom Bundesfinanzministerium.</div>
+      <span class="blog-teaser-link">Artikel lesen &rarr;</span>
+    </div>
+  </a>
 </section>
 
 <!-- ══ FAQ ════════════════════════════════════ -->
