@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skyvai.de/sitemap.xml
+Sitemap: https://www.skyvai.de/sitemap.xml
