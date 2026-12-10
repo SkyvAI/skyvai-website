@@ -142,7 +142,12 @@ nav{
   box-shadow:0 0 20px var(--gv);transition:all .2s!important;
 }
 .nav-cta:hover{transform:translateY(-1px);box-shadow:0 4px 30px var(--gv)!important}
-.nav-hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.nav-hamburger{
+  display:none;flex-direction:column;gap:5px;min-width:44px;min-height:44px;
+  align-items:center;justify-content:center;cursor:pointer;padding:8px;
+  background:transparent;border:0;border-radius:6px;
+}
+.nav-hamburger:focus-visible,.nav-mobile a:focus-visible{outline:2px solid var(--sl);outline-offset:3px}
 .nav-hamburger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:all .3s}
 .nav-mobile{
   display:none;position:fixed;top:72px;left:0;right:0;
@@ -150,7 +155,7 @@ nav{
   padding:24px 40px;flex-direction:column;gap:16px;
   border-bottom:1px solid var(--bd);z-index:999;
 }
-.nav-mobile.open{display:flex}
+@media(max-width:768px){.nav-mobile:not([hidden]){display:flex}}
 .nav-mobile a{color:var(--text);text-decoration:none;font-size:16px;padding:8px 0;border-bottom:1px solid var(--bd)}
 .nav-mobile .nav-cta{border:none;text-align:center;margin-top:8px}
 
@@ -398,10 +403,9 @@ nav{
   max-width:1100px;margin:0 auto;display:flex;
   align-items:center;gap:40px;flex-wrap:wrap;justify-content:center;
 }
-.trust-bar-lbl{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--mu);white-space:nowrap}
+.trust-bar-lbl{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:2px;color:#b9b4cc;white-space:nowrap}
 .trust-logos{display:flex;gap:32px;align-items:center;flex-wrap:wrap;justify-content:center}
-.trust-logo{font-weight:700;font-size:14px;color:rgba(255,255,255,.18);transition:color .2s}
-.trust-logo:hover{color:rgba(255,255,255,.45)}
+.trust-logo{font-weight:700;font-size:14px;color:#b9b4cc}
 .mid-badge{
   display:inline-flex;align-items:center;gap:8px;
   background:linear-gradient(135deg,rgba(16,185,129,.08),rgba(6,214,199,.06));
@@ -1075,23 +1079,23 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
     <li><a href="https://www.skyvai.de/erstehilfe.html">Erste Hilfe App</a></li>
     <li><a href="https://www.skyvai.de/blog.html">Blog<span class="nav-new">NEU</span></a></li>
     <li><a href="https://www.skyvai.de/impressum.html">Impressum</a></li>
-    <li><a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="nav-cta">Erstgespräch buchen</a></li>
+    <li><a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="nav-cta">Kostenloses Erstgespräch</a></li>
   </ul>
-  <div class="nav-hamburger" onclick="toggleMenu()" aria-label="Menü">
+  <button class="nav-hamburger" id="nav-toggle" type="button" aria-label="Menü" aria-controls="nav-mobile" aria-expanded="false">
     <span></span><span></span><span></span>
-  </div>
+  </button>
 </nav>
-<div class="nav-mobile" id="nav-mobile">
+<div class="nav-mobile" id="nav-mobile" hidden>
   <a href="https://www.skyvai.de/leistungen.html">Leistungen</a>
   <a href="https://www.skyvai.de/erstehilfe.html">Erste Hilfe App</a>
   <a href="https://www.skyvai.de/blog.html">Blog<span class="nav-new">NEU</span></a>
   <a href="https://www.skyvai.de/impressum.html">Impressum</a>
-  <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="nav-cta">Erstgespräch buchen</a>
+  <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="nav-cta">Kostenloses Erstgespräch</a>
 </div>
 
 <!-- ══ HERO ══════════════════════════════════ -->
 <section class="hero">
-  <div id="particles"><canvas class="particles-js-canvas-el" width="2548" height="1274" style="width: 100%; height: 100%;"></canvas></div>
+  <div id="particles" aria-hidden="true"><canvas class="particles-js-canvas-el" width="2548" height="1274" style="width: 100%; height: 100%;"></canvas></div>
   <div class="hero-bg"></div>
   <div style="position:absolute;inset:0;background-image:url(&#39;https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&amp;q=60&amp;auto=format&amp;fit=crop&#39;);background-size:cover;background-position:center;opacity:.04;pointer-events:none;"></div>
   <div class="hero-orb hero-orb-1"></div>
@@ -1126,7 +1130,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
 
       <div class="hero-actions">
         <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="btn-primary">
-          Kostenloser KI-Check
+          Kostenloses Erstgespräch
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
         </a>
         <a href="https://www.skyvai.de/leistungen.html" class="btn-secondary">Leistungen ansehen</a>
@@ -1321,7 +1325,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
     </div>
     <div style="text-align:center;">
       <p style="font-size:17px;color:var(--mu);max-width:500px;margin:0 auto 28px;">Im kostenlosen Erstgespräch schauen wir, welche Abläufe sich für KI eignen.</p>
-      <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="btn-primary">Jetzt kostenlos starten →</a>
+      <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="btn-primary">Kostenloses Erstgespräch →</a>
     </div>
   </div>
 </section>
@@ -1508,10 +1512,10 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
     <div class="cta-inner">
       <span class="eyebrow" style="display:block;text-align:center;">Jetzt starten - kostenlos</span>
       <h2 class="cta-title">Ihr Unternehmen.<br><em>KI-ready. In Wochen.</em></h2>
-      <p class="cta-sub">30 Minuten. Kostenloser KI-Potenzial-Check. Kein Risiko, keine Verpflichtung. Wir zeigen Ihnen konkret, was bei Ihnen möglich ist - und was nicht.</p>
+      <p class="cta-sub">30 Minuten, kostenlos und unverbindlich. Wir schauen gemeinsam, welche Abläufe sich in Ihrem Unternehmen für KI eignen.</p>
       <div class="cta-btns">
         <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="btn-primary">
-          Kostenlosen Termin buchen
+          Kostenloses Erstgespräch
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
         </a>
         <a href="mailto:skyvai@hotmail.com" class="btn-secondary">skyvai@hotmail.com</a>
@@ -1565,7 +1569,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
         <li><a href="mailto:skyvai@hotmail.com">skyvai@hotmail.com</a></li>
         <li><a rel="noopener noreferrer" href="https://www.linkedin.com/company/skyvai" target="_blank">LinkedIn</a></li>
         <li><a rel="noopener noreferrer" href="https://www.instagram.com/skyvai_ger/" target="_blank">Instagram</a></li>
-        <li><a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank">Termin buchen</a></li>
+        <li><a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank">Kostenloses Erstgespräch</a></li>
       </ul>
     </div>
   </div>
@@ -1588,13 +1592,32 @@ window.addEventListener('scroll', () => {
 });
 
 // Mobile menu
-function toggleMenu() {
-  document.getElementById('nav-mobile').classList.toggle('open');
+const navToggle = document.getElementById('nav-toggle');
+const mobileNav = document.getElementById('nav-mobile');
+const mobileViewport = window.matchMedia('(max-width: 768px)');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function setMobileMenu(open) {
+  mobileNav.hidden = !open;
+  navToggle.setAttribute('aria-expanded', String(open));
 }
+function outsideMobileMenu(target) {
+  return !navToggle.contains(target) && !mobileNav.contains(target);
+}
+navToggle.addEventListener('click', () => setMobileMenu(mobileNav.hidden));
 document.addEventListener('click', e => {
-  if (!e.target.closest('nav') && !e.target.closest('#nav-mobile'))
-    document.getElementById('nav-mobile').classList.remove('open');
+  if (!mobileNav.hidden && outsideMobileMenu(e.target)) setMobileMenu(false);
 });
+document.addEventListener('focusin', e => {
+  if (!mobileNav.hidden && outsideMobileMenu(e.target)) setMobileMenu(false);
+});
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape' || mobileNav.hidden || outsideMobileMenu(e.target)) return;
+  e.preventDefault();
+  setMobileMenu(false);
+  navToggle.focus();
+});
+mobileViewport.addEventListener('change', () => setMobileMenu(false));
 
 // Scroll reveal
 const ro = new IntersectionObserver(entries => {
@@ -1614,14 +1637,20 @@ const co = new IntersectionObserver(entries => {
     const el = e.target;
     const target = +el.dataset.target;
     const suf = el.dataset.suf || '';
+    const show = value => {
+      el.textContent = (target >= 100 ? Math.round(value).toLocaleString('de') : Math.round(value * 10) / 10) + suf;
+    };
+    co.unobserve(el);
+    if (reduceMotion.matches) {
+      show(target);
+      return;
+    }
     let cur = 0;
-    const step = target / 55;
     const t = setInterval(() => {
-      cur = Math.min(cur + step, target);
-      el.textContent = (target >= 100 ? Math.round(cur).toLocaleString('de') : Math.round(cur * 10) / 10) + suf;
+      cur = reduceMotion.matches ? target : Math.min(cur + target / 55, target);
+      show(cur);
       if (cur >= target) clearInterval(t);
     }, 18);
-    co.unobserve(el);
   });
 }, {threshold: 0.5});
 document.querySelectorAll('.counter-num[data-target]').forEach(el => co.observe(el));
@@ -1637,22 +1666,37 @@ function toggleFaq(el) {
 <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
 
 <script>
-particlesJS("particles", {
-  "particles": {
-    "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
-    "size": { "value": 2 },
-    "color": { "value": "#6d28d9" },
-    "opacity": { "value": 0.5 },
-    "line_linked": {
-      "enable": true,
-      "color": "#6d28d9",
-      "opacity": 0.25,
-      "distance": 150
+function syncParticleMotion() {
+  if (typeof particlesJS !== 'function') return;
+  const engine = window.pJSDom.find(entry => entry.pJS.canvas.el.parentElement?.id === 'particles')?.pJS;
+  if (engine) {
+    const move = !reduceMotion.matches;
+    if (engine.particles.move.enable === move) return;
+    engine.particles.move.enable = move;
+    if (move) engine.fn.vendors.draw();
+    else cancelAnimationFrame(engine.fn.drawAnimFrame);
+    return;
+  }
+  if (reduceMotion.matches) return;
+  particlesJS("particles", {
+    "particles": {
+      "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+      "size": { "value": 2 },
+      "color": { "value": "#6d28d9" },
+      "opacity": { "value": 0.5 },
+      "line_linked": {
+        "enable": true,
+        "color": "#6d28d9",
+        "opacity": 0.25,
+        "distance": 150
+      },
+      "move": { "speed": 1 }
     },
-    "move": { "speed": 1 }
-  },
-  "retina_detect": true
-});
+    "retina_detect": true
+  });
+}
+syncParticleMotion();
+reduceMotion.addEventListener('change', syncParticleMotion);
 </script>
    
 <!-- ═══════════════════════════════════════════
@@ -1999,6 +2043,15 @@ particlesJS("particles", {
     height: 480px;
   }
   #jan-widget { right: 20px; bottom: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  #particles { visibility: hidden; }
 }
 </style>
 
