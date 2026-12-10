@@ -1135,7 +1135,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
       <div class="hero-trust">
         <div class="trust-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-          Ergebnisse in 1–2 Wochen
+          Ziele gemeinsam festlegen
         </div>
         <div class="trust-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -1166,12 +1166,12 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
               <div class="hero-metric-lbl">Übersicht</div>
             </div>
             <div class="hero-metric">
-              <div class="hero-metric-val">3h</div>
-              <div class="hero-metric-lbl">Einsparen/Tag</div>
+              <div class="hero-metric-val">Zeit</div>
+              <div class="hero-metric-lbl">für Wichtiges</div>
             </div>
             <div class="hero-metric">
-              <div class="hero-metric-val">14d</div>
-              <div class="hero-metric-lbl">bis Ergebnisse</div>
+              <div class="hero-metric-val">Erste</div>
+              <div class="hero-metric-lbl">Ergebnisse</div>
             </div>
           </div>
           <div class="hero-progress">
@@ -1195,7 +1195,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
             <span style="font-size:1.2rem;">⚡</span>
             <div>
               <div style="font-weight:600;color:#fff;font-size:.8rem;">Automatisiert</div>
-              <div style="color:rgba(232,232,232,.55);font-size:.7rem;">247 Prozesse diese Woche</div>
+              <div style="color:rgba(232,232,232,.55);font-size:.7rem;">Abläufe laufen automatisch</div>
             </div>
           </div>
         </div>
@@ -1341,19 +1341,19 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
         <div style="height:120px;border-radius:14px;overflow:hidden;margin-bottom:18px;position:relative;"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80&auto=format&fit=crop" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.6;"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,20,.85) 0%,rgba(10,8,20,.15) 100%);"></div></div><div class="b-icon">🔧</div>
         <div class="b-title">Handwerk &amp; Industrie</div>
         <div class="b-text">Angebotserstellung automatisieren, Terminplanung per KI, Dokumentation ohne Aufwand.</div>
-        <div class="b-pill">Ø -3h täglich</div>
+        <div class="b-pill">Weniger Routinearbeit</div>
       </div>
       <div class="b-card reveal">
         <div style="height:120px;border-radius:14px;overflow:hidden;margin-bottom:18px;position:relative;"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80&auto=format&fit=crop" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.6;"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,20,.85) 0%,rgba(10,8,20,.15) 100%);"></div></div><div class="b-icon">🛒</div>
         <div class="b-title">Handel &amp; E-Commerce</div>
         <div class="b-text">Produktbeschreibungen, Kundensupport-Bot, automatisierte Newsletter - skalierbar ohne Mehraufwand.</div>
-        <div class="b-pill">+40% Conversion</div>
+        <div class="b-pill">Skalierbar</div>
       </div>
       <div class="b-card reveal">
         <div style="height:120px;border-radius:14px;overflow:hidden;margin-bottom:18px;position:relative;"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&auto=format&fit=crop" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.6;"><div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,20,.85) 0%,rgba(10,8,20,.15) 100%);"></div></div><div class="b-icon">💼</div>
         <div class="b-title">Dienstleistung &amp; Beratung</div>
         <div class="b-text">Lead-Qualifizierung, Terminbuchung, Reporting-Automatisierung. Mehr Zeit für Kunden.</div>
-        <div class="b-pill">-60% Verwaltung</div>
+        <div class="b-pill">Weniger Verwaltung</div>
       </div>
     </div>
   </div>
@@ -1397,8 +1397,8 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
   <div class="container">
     <div class="counter-grid">
       <div class="reveal" style="text-align:center;">
-        <div class="counter-num" data-target="68" data-suf="%">0%</div>
-        <div class="counter-lbl">Zeitersparnis<br>im Durchschnitt</div>
+        <div class="counter-num">Individuell</div>
+        <div class="counter-lbl">Zeitersparnis<br>je nach Prozess</div>
       </div>
       <div class="reveal" style="text-align:center;">
         <div class="counter-num" data-target="48" data-suf="h">0h</div>
@@ -1624,7 +1624,7 @@ const co = new IntersectionObserver(entries => {
     co.unobserve(el);
   });
 }, {threshold: 0.5});
-document.querySelectorAll('.counter-num').forEach(el => co.observe(el));
+document.querySelectorAll('.counter-num[data-target]').forEach(el => co.observe(el));
 
 // FAQ toggle
 function toggleFaq(el) {
