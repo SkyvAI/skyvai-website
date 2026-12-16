@@ -1141,7 +1141,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
       <span class="trust-logo">Make.com</span>
       <span class="trust-logo">n8n</span>
     </div>
-    <div class="mid-badge">🇩🇪 Fördermöglichkeiten prüfen wir im Einzelfall</div>
+    <div class="mid-badge">Fördermöglichkeiten prüfen wir im Einzelfall</div>
   </div>
 </div>
 
@@ -1834,6 +1834,19 @@ function toggleFaq(el) {
     height: 480px;
   }
   #jan-widget { right: 20px; bottom: 20px; }
+}
+
+/* Keep the mobile chat button in the header clear of the page content. */
+@media (max-width: 768px) {
+  .sky-home #jan-widget { top: 12px; right: 70px; bottom: auto; }
+  .sky-home #jan-toggle { width: 44px; height: 44px; }
+  .sky-home #jan-window {
+    top: 52px;
+    right: -54px;
+    bottom: auto;
+    width: min(360px, calc(100vw - 32px));
+    height: min(520px, calc(100dvh - 80px));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

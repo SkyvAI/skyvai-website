@@ -18,7 +18,7 @@ body :is(h1,.article-title,.article-h1,.hero-h1,.page-title){letter-spacing:-.04
 body :is(h1,h2,h3){text-wrap:pretty}
 body :is(.nav-logo-text,.site-header .logo,.nav-logo > span:first-of-type){font-family:SkyMichroma,system-ui,sans-serif;letter-spacing:-.055em;color:var(--sky-ink);-webkit-text-fill-color:currentColor;background:none}
 body :is(nav,.site-header,footer,.nav-mobile){background:#151022!important;border-color:var(--sky-edge)}
-body :is(.hero-bg,.blog-hero,.page-hero){background:radial-gradient(ellipse at 80% 12%,#2b1d4d,transparent 67%),var(--sky-base)}
+body :is(.hero-bg,.page-hero){background:radial-gradient(ellipse at 80% 12%,#2b1d4d,transparent 67%),var(--sky-base)}
 body :is(.hero-grid,.hero-grid-bg,.particle){display:none}
 body :is(.nav-cta,.btn-primary){background:#e8d8ff;color:#26143f!important;border:1px solid transparent;border-radius:8px;box-shadow:none!important;min-height:44px;text-decoration:none}
 body :is(.nav-cta,.btn-primary):hover{transform:none;text-decoration:underline;text-underline-offset:4px}
@@ -97,3 +97,7 @@ body :is(.reveal,.reveal-left,.reveal-right,.reveal-l,.reveal-r){opacity:1!impor
 body :is(.hero-stat-badge,.phone-float,.sos-dot,.phone-112-box,.status-pill-dot){animation:none!important}
 body :is(h1,h2,h3,div,span)[style*="Space Age"]{font-family:SkyGrotesk,system-ui,sans-serif!important}
 body .feat-text h2{hyphens:auto;overflow-wrap:anywhere}
+
+/* The archive's glow spans the viewport without widening its reading column. */
+body .blog-hero{max-width:none;background:radial-gradient(ellipse at 64% 0%,#2b1d4d,transparent 71%)}
+body .blog-hero h1{max-width:720px;margin-inline:auto}
