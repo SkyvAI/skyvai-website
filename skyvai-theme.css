@@ -107,4 +107,4 @@ html body{font-size:16px;line-height:1.6}
 body :is(p,li,td,th,dd,dt){font-size:16px!important;line-height:1.6!important}
 body :is(nav,header,footer) :is(p,li){font-size:13px!important;line-height:1.5!important}
 body :is(main,article,section,.container) :is(small,.archive-date,.article-meta,.meta-text,.stat-label,figcaption){font-size:13px;line-height:1.5}
-body:not(.sky-home) :is(h1,.article-title,.article-h1,.hero-h1,.page-title){font-size:clamp(30px,5vw,52px)!important;line-height:1.1!important}
+body:not(.sky-home) :is(h1,.article-title,.article-h1,.hero-h1,.page-title){font-size:clamp(36px,6vw,71px)!important;line-height:1.02!important;font-weight:400!important;letter-spacing:-.05em!important}
