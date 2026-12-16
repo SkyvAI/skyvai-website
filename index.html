@@ -83,8 +83,9 @@
 <noscript>
 <style>.reveal,.reveal-left,.reveal-right{opacity:1!important;transform:none!important}</style>
 </noscript>
+<link rel="stylesheet" href="/skyvai-theme.css">
 </head>
-<body>
+<body class="sky-home">
 <style>
 @font-face {
   font-family: 'Space Age';
@@ -1093,127 +1094,40 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
 </div>
 
 <!-- ══ HERO ══════════════════════════════════ -->
-<section class="hero">
-  <div id="particles" aria-hidden="true"><canvas class="particles-js-canvas-el" width="2548" height="1274" style="width: 100%; height: 100%;"></canvas></div>
-  <div class="hero-bg"></div>
-  <div style="position:absolute;inset:0;background-image:url(&#39;https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&amp;q=60&amp;auto=format&amp;fit=crop&#39;);background-size:cover;background-position:center;opacity:.04;pointer-events:none;"></div>
-  <div class="hero-orb hero-orb-1"></div>
-  <div class="hero-orb hero-orb-2"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-scan"></div>
-  <div class="hero-inner">
-  
-
-    <!-- LEFT: Text & IHK-Badge -->
-    <div class="hero-content">
-
-      <!-- IHK-Badge als klickbarer Verifikationslink -->
-      <a href="https://badges-api.ihk-kompetenz.plus/public/assertions/701399ba-2ea7-4a1d-b244-24ae167fde9e?id=U2FsdGVkX1/N0aCjYod1tzGZAN3NUc/xibC25VmVn9x09qSuMtj0U1+O4IC4HuhY" target="_blank" rel="noopener noreferrer" class="hero-badge">
-        <img src="./ihk-badge.png" alt="IHK Zertifikat KI-Manager">
-        <div class="hero-badge-text">
-          <span class="hero-badge-title">IHK-zertifiziert</span>
-          <span class="hero-badge-sub">KI-Manager · Verifiziert</span>
-          <span class="hero-badge-link">Zertifikat prüfen →</span>
-        </div>
-      </a>
-
-      <div class="hero-eyebrow">KI-Agentur mit Sitz in Essen</div>
-
-      <h1 class="hero-h1">
-        Digitale Transformation,<br>
-        die <span class="hl">wirklich</span><br>
-        funktioniert.
-      </h1>
-
-      <p class="hero-sub">Wir helfen kleinen und mittleren Unternehmen, wiederkehrende Aufgaben mit KI zu automatisieren. Im Ruhrgebiet kommen wir zu Ihnen. Projekte setzen wir auch deutschlandweit online um.</p>
-
+<section class="sky-home-hero" aria-labelledby="sky-home-title">
+  <div class="sky-home-inner">
+    <div class="sky-home-copy">
+      <div class="sky-kicker">KI-Agentur mit Sitz in Essen</div>
+      <h1 id="sky-home-title">KI für den Mittelstand: <em>beraten, umsetzen, schulen.</em></h1>
+      <p class="sky-home-lead">Wir planen Ihre KI-Projekte, richten Anwendungen ein und schulen Ihr Team. Eine gemeinsame Wissensdatenbank verbindet Ihre Werkzeuge, statt neue Insellösungen zu schaffen. Im Ruhrgebiet vor Ort, deutschlandweit online.</p>
       <div class="hero-actions">
         <a rel="noopener noreferrer" href="https://www.cal.eu/skyvai/erstgespraech" target="_blank" class="btn-primary">
           Kostenloses Erstgespräch
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
         </a>
-        <a href="https://www.skyvai.de/leistungen.html" class="btn-secondary">Leistungen ansehen</a>
-      </div>
-
-      <div class="hero-trust">
-        <div class="trust-item">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-          Ziele gemeinsam festlegen
-        </div>
-        <div class="trust-item">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-          Fördermöglichkeiten im Einzelfall
-        </div>
-        <div class="trust-item">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-          Kostenloser Potenzial-Check
-        </div>
+        <a href="#leistungen" class="btn-secondary">Leistungen ansehen</a>
       </div>
     </div>
-
-    <!-- RIGHT: KI-Dashboard -->
-    <div class="hero-visual">
-      <div class="hero-card-wrap">
-        <div class="hero-card">
-          <div class="hero-card-header">
-            <span class="hero-card-title">KI-Dashboard · Beispiel</span>
-            <span class="hero-card-badge"><span class="dot"></span> Beispiel</span>
-          </div>
-          <div class="hero-metrics">
-            <div class="hero-metric">
-              <div class="hero-metric-val">weniger</div>
-              <div class="hero-metric-lbl">Zeitaufwand</div>
-            </div>
-            <div class="hero-metric">
-              <div class="hero-metric-val">mehr</div>
-              <div class="hero-metric-lbl">Übersicht</div>
-            </div>
-            <div class="hero-metric">
-              <div class="hero-metric-val">Zeit</div>
-              <div class="hero-metric-lbl">für Wichtiges</div>
-            </div>
-            <div class="hero-metric">
-              <div class="hero-metric-val">Erste</div>
-              <div class="hero-metric-lbl">Ergebnisse</div>
-            </div>
-          </div>
-          <div class="hero-progress">
-            <div class="hero-prog-item">
-              <div class="hero-prog-header"><span>E-Mail-Workflows</span><span></span></div>
-              <div class="hero-prog-bar"><div class="hero-prog-fill" style="width:92%"></div></div>
-            </div>
-            <div class="hero-prog-item">
-              <div class="hero-prog-header"><span>Kundenservice-Bot</span><span></span></div>
-              <div class="hero-prog-bar"><div class="hero-prog-fill" style="width:87%"></div></div>
-            </div>
-            <div class="hero-prog-item">
-              <div class="hero-prog-header"><span>Content-Pipeline</span><span></span></div>
-              <div class="hero-prog-bar"><div class="hero-prog-fill" style="width:74%"></div></div>
-            </div>
-          </div>
+    <div class="sky-home-side">
+      <a href="https://badges-api.ihk-kompetenz.plus/public/assertions/701399ba-2ea7-4a1d-b244-24ae167fde9e?id=U2FsdGVkX1/N0aCjYod1tzGZAN3NUc/xibC25VmVn9x09qSuMtj0U1+O4IC4HuhY" target="_blank" rel="noopener noreferrer" class="sky-credential">
+        <img src="./ihk-badge.png" width="52" height="52" alt="">
+        <div class="hero-badge-text">
+          <span class="hero-badge-title">Mike Hasch · IHK-zertifiziert</span>
+          <span class="hero-badge-sub">KI-Manager · Verifiziert</span>
+          <span class="hero-badge-link">Zertifikat prüfen →</span>
         </div>
-
-        <div class="hero-float-1">
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:1.2rem;">⚡</span>
-            <div>
-              <div style="font-weight:600;color:#fff;font-size:.8rem;">Automatisiert</div>
-              <div style="color:rgba(232,232,232,.55);font-size:.7rem;">Abläufe laufen automatisch</div>
-            </div>
-          </div>
-        </div>
-        <div class="hero-float-2">
-          <div style="display:flex;align-items:center;gap:10px;">
-            <span style="font-size:1.2rem;">🏆</span>
-            <div>
-              <div style="font-weight:600;color:var(--aq);font-size:.8rem;">IHK-zertifiziert</div>
-              <div style="color:rgba(232,232,232,.55);font-size:.7rem;">KI-Manager · NRW</div>
-            </div>
-          </div>
-        </div>
-      </div>
+      </a>
+      <section class="sky-workflow" aria-labelledby="sky-workflow-title">
+        <div class="sky-workflow-head"><h2 id="sky-workflow-title">Beispiel: E-Mail → CRM</h2><span>Kein Kundenprojekt</span></div>
+        <div class="sky-meter" aria-hidden="true"><span></span></div>
+        <ol class="sky-steps">
+            <li><button class="sky-step" type="button" aria-pressed="false"><span class="sky-step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 7l9 6 9-6"/></svg></span><span><strong>Anfrage kommt per E-Mail</strong><small>Die KI sortiert sie nach Thema.</small></span><span class="sky-index" aria-hidden="true">01</span></button></li>
+            <li><button class="sky-step" type="button" aria-pressed="false"><span class="sky-step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z M8 9h8 M8 13h8 M8 16h4"/></svg></span><span><strong>Anfrage landet im CRM</strong><small>Der Vorgang wird erfasst.</small></span><span class="sky-index" aria-hidden="true">02</span></button></li>
+            <li><button class="sky-step" type="button" aria-pressed="false"><span class="sky-step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M5 20a7 7 0 0 1 14 0"/></svg></span><span><strong>Bei Unklarheit übernimmt das Team</strong><small>Ein Mensch prüft den Fall.</small></span><span class="sky-index" aria-hidden="true">03</span></button></li>
+        </ol>
+        <div class="sky-workflow-foot"><span>Beispiel für Anfragebearbeitung</span><button type="button" class="sky-play">Ablauf zeigen <span aria-hidden="true">▶</span></button></div>
+      </section>
     </div>
-
   </div>
 </section>
 <!-- ══ TRUST BAR ══════════════════════════════ -->
@@ -1233,65 +1147,18 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
 
 <!-- ══ SERVICES ══════════════════════════════ -->
 
-<!-- AI IMAGERY STRIP -->
-<div style="overflow:hidden;height:200px;position:relative;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05);">
-  <div style="display:flex;height:100%;animation:scrollStrip 35s linear infinite;width:max-content;">
-    <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80&auto=format&fit=crop" alt="" style="height:200px;width:280px;object-fit:cover;opacity:.45;flex-shrink:0;">
-  </div>
-  <div style="position:absolute;inset:0;background:linear-gradient(to right,#0a0814 0%,transparent 12%,transparent 88%,#0a0814 100%);pointer-events:none;"></div>
-  <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:&#39;DM Mono&#39;,monospace;font-size:9px;letter-spacing:5px;color:rgba(255,255,255,.2);white-space:nowrap;text-align:center;">KI · Automatisierung · Transformation · NRW</div>
-</div>
-<section class="services-sec" id="leistungen">
+<section class="sky-offer" id="leistungen" aria-labelledby="sky-offer-title">
   <div class="container">
-    <div class="reveal">
-      <span class="eyebrow">Was wir tun</span>
-      <h2 class="sec-title">KI, die Ihr<br><em>Unternehmen</em> voranbringt</h2>
-      <p class="sec-sub">Von der Strategie bis zur fertigen Lösung - alles aus einer Hand.</p>
+    <span class="sky-kicker">Was wir tun</span>
+    <h2 id="sky-offer-title">Von der Beratung bis zur Umsetzung</h2>
+    <p class="sky-home-lead">Eine gemeinsame Wissensdatenbank bildet die Basis, damit Ihre KI-Anwendungen zusammenarbeiten.</p>
+    <div class="sky-offer-grid">
+      <article class="sky-offer-card"><span class="sky-index" aria-hidden="true">01</span><h3>Beratung &amp; Planung</h3><p>Wir klären, wo KI Ihre Abläufe verbessert, und legen gemeinsam fest, womit wir anfangen.</p></article>
+      <article class="sky-offer-card"><span class="sky-index" aria-hidden="true">02</span><h3>Implementierung &amp; Automatisierung</h3><p>Wir richten KI-Anwendungen ein, verbinden sie mit Ihren Werkzeugen und automatisieren wiederkehrende Aufgaben, etwa bei E-Mails, Angeboten und Berichten.</p></article>
+      <article class="sky-offer-card"><span class="sky-index" aria-hidden="true">03</span><h3>Schulung im Arbeitsalltag</h3><p>In Workshops lernt Ihr Team, mit den eingerichteten Anwendungen und der gemeinsamen Wissensdatenbank zu arbeiten.</p></article>
     </div>
-    <div class="services-grid">
-      <div class="s-card reveal" style="--delay: .05s; transition-delay: 0s;">
-        <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2ExIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzZkMjhkOSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdhMiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiIHN0b3Atb3BhY2l0eT0iMC4zIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDZkNmM3IiBzdG9wLW9wYWNpdHk9IjAuMSIvPjwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjMGEwODE0Ii8+CiAgPCEtLSBHcmlkIGRvdHMgLS0+CiAgPGcgb3BhY2l0eT0iMC4xNSI+CiAgICA8Y2lyY2xlIGN4PSI1MCIgY3k9IjQwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iNDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSIyNTAiIGN5PSI0MCIgcj0iMiIgZmlsbD0iIzZkMjhkOSIvPjxjaXJjbGUgY3g9IjM1MCIgY3k9IjQwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iNDUwIiBjeT0iNDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSI1NTAiIGN5PSI0MCIgcj0iMiIgZmlsbD0iIzZkMjhkOSIvPgogICAgPGNpcmNsZSBjeD0iNTAiIGN5PSIxMDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSIyNTAiIGN5PSIxMDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSIxMDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSI0NTAiIGN5PSIxMDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz48Y2lyY2xlIGN4PSI1NTAiIGN5PSIxMDAiIHI9IjIiIGZpbGw9IiM2ZDI4ZDkiLz4KICAgIDxjaXJjbGUgY3g9IjUwIiBjeT0iMTYwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTYwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iMjUwIiBjeT0iMTYwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iMzUwIiBjeT0iMTYwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iNDUwIiBjeT0iMTYwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+PGNpcmNsZSBjeD0iNTUwIiBjeT0iMTYwIiByPSIyIiBmaWxsPSIjNmQyOGQ5Ii8+CiAgPC9nPgogIDwhLS0gRmxvdyBub2RlcyAtLT4KICA8cmVjdCB4PSI0MCIgeT0iODAiIHdpZHRoPSI4MCIgaGVpZ2h0PSI0MCIgcng9IjgiIGZpbGw9InVybCgjZ2EyKSIgc3Ryb2tlPSIjNmQyOGQ5IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjgwIiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjNGI1ZmQiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiPkUtTUFJTDwvdGV4dD4KICA8cGF0aCBkPSJNMTIyIDEwMCBMMTc4IDEwMCIgc3Ryb2tlPSJ1cmwoI2dhMSkiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPGRlZnM+PG1hcmtlciBpZD0iYXJyIiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiByZWZYPSI2IiByZWZZPSIzIiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDAgTDYsMyBMMCw2IiBmaWxsPSIjMGVhNWU5Ii8+PC9tYXJrZXI+PC9kZWZzPgogIDxyZWN0IHg9IjE4MCIgeT0iODAiIHdpZHRoPSI4MCIgaGVpZ2h0PSI0MCIgcng9IjgiIGZpbGw9InVybCgjZ2EyKSIgc3Ryb2tlPSIjMGVhNWU5IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjIyMCIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LXNpemU9IjExIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIj5LSS1DSEVDSzwvdGV4dD4KICA8cGF0aCBkPSJNMjYyIDEwMCBMMzE4IDEwMCIgc3Ryb2tlPSJ1cmwoI2dhMSkiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+CiAgPHJlY3QgeD0iMzIwIiB5PSI4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0idXJsKCNnYTIpIiBzdHJva2U9IiMwNmQ2YzciIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMzYwIiB5PSIxMDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwNmQ2YzciIGZvbnQtc2l6ZT0iMTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiPkFOR0VCT1Q8L3RleHQ+CiAgPHBhdGggZD0iTTQwMiAxMDAgTDQ1OCAxMDAiIHN0cm9rZT0idXJsKCNnYTEpIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPgogIDxyZWN0IHg9IjQ2MCIgeT0iODAiIHdpZHRoPSI4MCIgaGVpZ2h0PSI0MCIgcng9IjgiIGZpbGw9InVybCgjZ2EyKSIgc3Ryb2tlPSIjNmQyOGQ5IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjUwMCIgeT0iMTA1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzRiNWZkIiBmb250LXNpemU9IjExIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIj5GRVJUSUcg4pyTPC90ZXh0PgogIDwhLS0gR2xvdyAtLT4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMTAwIiByeD0iMjAwIiByeT0iNjAiIGZpbGw9IiM2ZDI4ZDkiIG9wYWNpdHk9IjAuMDQiLz4KPC9zdmc+" alt="Automatisierung">
-        <div class="s-icon" style="background:rgba(109,40,217,.15);">⚡</div>
-        <div class="s-title">KI-Automatisierung</div>
-        <div class="s-desc">Workflows mit Make.com, n8n, Zapier - E-Mail, Angebote, Reporting. Weniger Routinearbeit im Alltag.</div>
-        <div class="s-tags"><span class="tag">Make.com</span><span class="tag">n8n</span><span class="tag">Zapier</span></div>
-      </div>
-      <div class="s-card reveal" style="--delay: .1s; transition-delay: 0.08s;">
-        <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdiMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2ZDI4ZDkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzBhMDgxNCIvPgogIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSIxMDAiIHJ4PSIyODAiIHJ5PSI4MCIgZmlsbD0iIzZkMjhkOSIgb3BhY2l0eT0iMC4wNCIvPgogIDwhLS0gQ2hhdCB3aW5kb3cgZnJhbWUgLS0+CiAgPHJlY3QgeD0iMTAwIiB5PSIyMCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIxNjAiIHJ4PSIxNiIgZmlsbD0iIzEyMTAyYSIgc3Ryb2tlPSIjZmZmZmZmMTAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDwhLS0gSGVhZGVyIC0tPgogIDxyZWN0IHg9IjEwMCIgeT0iMjAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMzYiIHJ4PSIxNiIgZmlsbD0iIzFjMWEzOCIvPgogIDxyZWN0IHg9IjEwMCIgeT0iMzgiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTgiIGZpbGw9IiMxYzFhMzgiLz4KICA8Y2lyY2xlIGN4PSIxMzAiIGN5PSIzOCIgcj0iMTAiIGZpbGw9InVybCgjZ2IxKSIvPgogIDx0ZXh0IHg9IjE0OCIgeT0iNDMiIGZpbGw9IiNlOGU0ZjAiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ta3l2QUkgQXNzaXN0YW50PC90ZXh0PgogIDxjaXJjbGUgY3g9IjQ3NiIgY3k9IjM4IiByPSI1IiBmaWxsPSIjMDZkNmM3Ii8+CiAgPCEtLSBCb3QgYnViYmxlIC0tPgogIDxyZWN0IHg9IjEyMCIgeT0iNjYiIHdpZHRoPSIyMDAiIGhlaWdodD0iMzIiIHJ4PSIxMCIgZmlsbD0iIzFjMWEzOCIgc3Ryb2tlPSIjNmQyOGQ5MjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjEzNSIgeT0iODYiIGZpbGw9IiNjNGI1ZmQiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiPkhhbGxvISBXaWUga2FubiBpY2ggaGVsZmVuPzwvdGV4dD4KICA8IS0tIFVzZXIgYnViYmxlIC0tPgogIDxyZWN0IHg9IjI4MCIgeT0iMTA4IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjMyIiByeD0iMTAiIGZpbGw9IiM2ZDI4ZDkyMCIgc3Ryb2tlPSIjNmQyOGQ5NDAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDx0ZXh0IHg9IjI5NSIgeT0iMTI4IiBmaWxsPSIjMzhiZGY4IiBmb250LXNpemU9IjEwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIj5aZWlnIG1pciBldXJlIFByZWlzZS48L3RleHQ+CiAgPCEtLSBCb3QgdHlwaW5nIC0tPgogIDxyZWN0IHg9IjEyMCIgeT0iMTUwIiB3aWR0aD0iODAiIGhlaWdodD0iMjIiIHJ4PSIxMCIgZmlsbD0iIzFjMWEzOCIgc3Ryb2tlPSIjNmQyOGQ5MjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDxjaXJjbGUgY3g9IjE0MiIgY3k9IjE2MSIgcj0iMyIgZmlsbD0iIzZkMjhkOSIgb3BhY2l0eT0iMC44Ii8+CiAgPGNpcmNsZSBjeD0iMTU1IiBjeT0iMTYxIiByPSIzIiBmaWxsPSIjNmQyOGQ5IiBvcGFjaXR5PSIwLjUiLz4KICA8Y2lyY2xlIGN4PSIxNjgiIGN5PSIxNjEiIHI9IjMiIGZpbGw9IiM2ZDI4ZDkiIG9wYWNpdHk9IjAuMyIvPgo8L3N2Zz4=" alt="Chatbot">
-        <div class="s-icon" style="background:rgba(14,165,233,.15);">🤖</div>
-        <div class="s-title">Chatbots &amp; AI-Assistenten</div>
-        <div class="s-desc">Kundenservice-Bots für Website und WhatsApp, interne Wissens-Assistenten, Lead-Qualifizierung - 24/7.</div>
-        <div class="s-tags"><span class="tag">Website</span><span class="tag">WhatsApp</span><span class="tag">Intern</span></div>
-      </div>
-      <div class="s-card reveal" style="--delay: .15s; transition-delay: 0.16s;">
-        <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ3MxIiB4MT0iMCIgeTE9IjEiIHgyPSIwIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzZkMjhkOSIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNmQyOGQ5IiBzdG9wLW9wYWNpdHk9IjAuOCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdzMiIgeDE9IjAiIHkxPSIxIiB4Mj0iMCIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIwLjgiLz48L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnczMiIHgxPSIwIiB5MT0iMSIgeDI9IjAiIHkyPSIwIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMDZkNmM3IiBzdG9wLW9wYWNpdHk9IjAiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNmQ2YzciIHN0b3Atb3BhY2l0eT0iMC44Ii8+PC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIyMDAiIGZpbGw9IiMwYTA4MTQiLz4KICA8IS0tIEF4aXMgLS0+CiAgPGxpbmUgeDE9IjgwIiB5MT0iMTYwIiB4Mj0iNTYwIiB5Mj0iMTYwIiBzdHJva2U9IiNmZmZmZmYxNSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPGxpbmUgeDE9IjgwIiB5MT0iNDAiIHgyPSI4MCIgeTI9IjE2MCIgc3Ryb2tlPSIjZmZmZmZmMTUiIHN0cm9rZS13aWR0aD0iMSIvPgogIDwhLS0gR3JpZCBsaW5lcyAtLT4KICA8bGluZSB4MT0iODAiIHkxPSIxMjAiIHgyPSI1NjAiIHkyPSIxMjAiIHN0cm9rZT0iI2ZmZmZmZjA4IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8bGluZSB4MT0iODAiIHkxPSI4MCIgeDI9IjU2MCIgeTI9IjgwIiBzdHJva2U9IiNmZmZmZmYwOCIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPGxpbmUgeDE9IjgwIiB5MT0iNDAiIHgyPSI1NjAiIHkyPSI0MCIgc3Ryb2tlPSIjZmZmZmZmMDgiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDwhLS0gQmFycyAtLT4KICA8cmVjdCB4PSIxMTAiIHk9IjEwMCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjYwIiByeD0iNCIgZmlsbD0idXJsKCNnczEpIi8+CiAgPHJlY3QgeD0iMTkwIiB5PSI4MCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjgwIiByeD0iNCIgZmlsbD0idXJsKCNnczEpIi8+CiAgPHJlY3QgeD0iMjcwIiB5PSI2MCIgd2lkdGg9IjUwIiBoZWlnaHQ9IjEwMCIgcng9IjQiIGZpbGw9InVybCgjZ3MyKSIvPgogIDxyZWN0IHg9IjM1MCIgeT0iNDUiIHdpZHRoPSI1MCIgaGVpZ2h0PSIxMTUiIHJ4PSI0IiBmaWxsPSJ1cmwoI2dzMikiLz4KICA8cmVjdCB4PSI0MzAiIHk9IjMwIiB3aWR0aD0iNTAiIGhlaWdodD0iMTMwIiByeD0iNCIgZmlsbD0idXJsKCNnczMpIi8+CiAgPCEtLSBMaW5lIG92ZXJsYXkgLS0+CiAgPHBvbHlsaW5lIHBvaW50cz0iMTM1LDEwMCAyMTUsODAgMjk1LDYwIDM3NSw0NSA0NTUsMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA2ZDZjNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSIxMDAiIHI9IjQiIGZpbGw9IiMwNmQ2YzciLz4KICA8Y2lyY2xlIGN4PSIyMTUiIGN5PSI4MCIgcj0iNCIgZmlsbD0iIzA2ZDZjNyIvPgogIDxjaXJjbGUgY3g9IjI5NSIgY3k9IjYwIiByPSI0IiBmaWxsPSIjMDZkNmM3Ii8+CiAgPGNpcmNsZSBjeD0iMzc1IiBjeT0iNDUiIHI9IjQiIGZpbGw9IiMwNmQ2YzciLz4KICA8Y2lyY2xlIGN4PSI0NTUiIGN5PSIzMCIgcj0iNSIgZmlsbD0iIzA2ZDZjNyIgc3Ryb2tlPSIjMGEwODE0IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8IS0tIExhYmVscyAtLT4KICAKICAKICAKICAKICAKICAKICAKPHRleHQgeD0iMzAwIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjNGI1ZmQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiPkJFSVNQSUVMPC90ZXh0Pjwvc3ZnPg==" alt="Strategie">
-        <div class="s-icon" style="background:rgba(6,214,199,.12);">🗺️</div>
-        <div class="s-title">KI-Strategie &amp; Beratung</div>
-        <div class="s-desc">Individuelle KI-Roadmap, Potenzial-Analyse und ROI-fokussierter Umsetzungsplan mit Förderhinweis.</div>
-        <div class="s-tags"><span class="tag">Roadmap</span><span class="tag">Analyse</span><span class="tag">ROI</span></div>
-      </div>
-      <div class="s-card reveal" style="--delay: .2s; transition-delay: 0.24s;">
-        <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdjMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2ZDI4ZDkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzBhMDgxNCIvPgogIDwhLS0gUG9zdCBjYXJkcyAtLT4KICA8cmVjdCB4PSI0MCIgeT0iMzAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTQwIiByeD0iMTIiIGZpbGw9IiMxMjEwMmEiIHN0cm9rZT0iIzZkMjhkOTMwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8cmVjdCB4PSI0MCIgeT0iMzAiIHdpZHRoPSIxMjAiIGhlaWdodD0iNzUiIHJ4PSIxMiIgZmlsbD0iIzZkMjhkOTIwIi8+CiAgPHJlY3QgeD0iNDAiIHk9IjkzIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iIzZkMjhkOTIwIi8+CiAgPHRleHQgeD0iMTAwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzZkMjhkOSIgZm9udC1zaXplPSIyOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSI+4pqhPC90ZXh0PgogIDxyZWN0IHg9IjU1IiB5PSIxMTUiIHdpZHRoPSI5MCIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iI2ZmZmZmZjE1Ii8+CiAgPHJlY3QgeD0iNTUiIHk9IjEyNyIgd2lkdGg9IjcwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMTAiLz4KICA8cmVjdCB4PSI1NSIgeT0iMTM5IiB3aWR0aD0iNTAiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9IiNmZmZmZmYwOCIvPgogIDx0ZXh0IHg9IjEwMCIgeT0iMTYyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNmQyOGQ5IiBmb250LXNpemU9IjkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiPktBUlVTU0VMTDwvdGV4dD4KCiAgPHJlY3QgeD0iMTgwIiB5PSIzMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSIxMiIgZmlsbD0iIzEyMTAyYSIgc3Ryb2tlPSIjMGVhNWU5MzAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHJlY3QgeD0iMTgwIiB5PSIzMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI3NSIgcng9IjEyIiBmaWxsPSIjMGVhNWU5MjAiLz4KICA8cmVjdCB4PSIxODAiIHk9IjkzIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iIzBlYTVlOTIwIi8+CiAgPHRleHQgeD0iMjQwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBlYTVlOSIgZm9udC1zaXplPSIyOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSI+8J+kljwvdGV4dD4KICA8cmVjdCB4PSIxOTUiIHk9IjExNSIgd2lkdGg9IjkwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMTUiLz4KICA8cmVjdCB4PSIxOTUiIHk9IjEyNyIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMTAiLz4KICA8cmVjdCB4PSIxOTUiIHk9IjEzOSIgd2lkdGg9IjU1IiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMDgiLz4KICA8dGV4dCB4PSIyNDAiIHk9IjE2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzBlYTVlOSIgZm9udC1zaXplPSI5IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIj5SRUVMPC90ZXh0PgoKICA8cmVjdCB4PSIzMjAiIHk9IjMwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjE0MCIgcng9IjEyIiBmaWxsPSIjMTIxMDJhIiBzdHJva2U9IiMwNmQ2YzczMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHJlY3QgeD0iMzIwIiB5PSIzMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI3NSIgcng9IjEyIiBmaWxsPSIjMDZkNmM3MTUiLz4KICA8cmVjdCB4PSIzMjAiIHk9IjkzIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyIiByeD0iMCIgZmlsbD0iIzA2ZDZjNzE1Ii8+CiAgPHRleHQgeD0iMzgwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzA2ZDZjNyIgZm9udC1zaXplPSIyOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSI+8J+TiDwvdGV4dD4KICA8cmVjdCB4PSIzMzUiIHk9IjExNSIgd2lkdGg9IjkwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMTUiLz4KICA8cmVjdCB4PSIzMzUiIHk9IjEyNyIgd2lkdGg9IjY1IiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMTAiLz4KICA8cmVjdCB4PSIzMzUiIHk9IjEzOSIgd2lkdGg9IjgwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjZmZmZmZmMDgiLz4KICA8dGV4dCB4PSIzODAiIHk9IjE2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzA2ZDZjNyIgZm9udC1zaXplPSI5IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIj5TVE9SWTwvdGV4dD4KCiAgPHJlY3QgeD0iNDYwIiB5PSIzMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxNDAiIHJ4PSIxMiIgZmlsbD0iIzEyMTAyYSIgc3Ryb2tlPSIjZmZmZmZmMTAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDxyZWN0IHg9IjQ2MCIgeT0iMzAiIHdpZHRoPSIxMDAiIGhlaWdodD0iNzUiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZjA1Ii8+CiAgPHRleHQgeD0iNTEwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZmZmZjMwIiBmb250LXNpemU9IjI4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIj4rPC90ZXh0PgogIDx0ZXh0IHg9IjUxMCIgeT0iMTE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmZmZmMjAiIGZvbnQtc2l6ZT0iOSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSI+UkVEQUtUSU9OUzwvdGV4dD4KICA8dGV4dCB4PSI1MTAiIHk9IjEzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZmZmZjIwIiBmb250LXNpemU9IjkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiPlBMQU48L3RleHQ+Cjwvc3ZnPg==" alt="Content">
-        <div class="s-icon" style="background:rgba(245,158,11,.1);">📣</div>
-        <div class="s-title">KI-Content &amp; Marketing</div>
-        <div class="s-desc">Automatisierte Content-Pipelines: Social Media, SEO-Texte, Newsletter - konsistent und skalierbar.</div>
-        <div class="s-tags"><span class="tag">Social Media</span><span class="tag">SEO</span><span class="tag">Newsletter</span></div>
-      </div>
-      <div class="s-card reveal" style="--delay: .25s; transition-delay: 0.32s;">
-        <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9Imd3MSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM2ZDI4ZDkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzBhMDgxNCIvPgogIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSIxODAiIHJ4PSIyNjAiIHJ5PSI0MCIgZmlsbD0iIzZkMjhkOSIgb3BhY2l0eT0iMC4wNiIvPgogIDwhLS0gV2hpdGVib2FyZC9zY3JlZW4gLS0+CiAgPHJlY3QgeD0iMTgwIiB5PSIyMCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxMzAiIHJ4PSI4IiBmaWxsPSIjMTIxMDJhIiBzdHJva2U9IiM2ZDI4ZDkzMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSIzMDAiIHk9IjY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNmQyOGQ5IiBmb250LXNpemU9IjEzIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXdlaWdodD0iYm9sZCI+S0ktV09SS1NIT1A8L3RleHQ+CiAgPGxpbmUgeDE9IjIwMCIgeTE9IjgwIiB4Mj0iMzgwIiB5Mj0iODAiIHN0cm9rZT0iI2ZmZmZmZjEwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8cmVjdCB4PSIyMDAiIHk9IjkwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjYiIHJ4PSIzIiBmaWxsPSIjNmQyOGQ5MzAiLz4KICA8cmVjdCB4PSIyMDAiIHk9IjEwMiIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iIzBlYTVlOTIwIi8+CiAgPHJlY3QgeD0iMjAwIiB5PSIxMTQiIHdpZHRoPSI4MCIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iIzA2ZDZjNzE1Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMjYwLDEzMCAyOTAsMTA1IDMyMCwxMjAgMzUwLDkwIDM4MCw4MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDZkNmM3IiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC42Ii8+CiAgPCEtLSBQZW9wbGUgc2lsaG91ZXR0ZXMgLS0+CiAgPGNpcmNsZSBjeD0iODAiIGN5PSIxMjAiIHI9IjE2IiBmaWxsPSIjNmQyOGQ5MzAiIHN0cm9rZT0iIzZkMjhkOTUwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8cGF0aCBkPSJNNTUsMTcwIFE4MCwxNDUgMTA1LDE3MCIgZmlsbD0iIzZkMjhkOTIwIiBzdHJva2U9IiM2ZDI4ZDk0MCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPGNpcmNsZSBjeD0iMTUwIiBjeT0iMTI1IiByPSIxNCIgZmlsbD0iIzBlYTVlOTIwIiBzdHJva2U9IiMwZWE1ZTk0MCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHBhdGggZD0iTTEyNywxNzAgUTE1MCwxNDggMTczLDE3MCIgZmlsbD0iIzBlYTVlOTE1IiBzdHJva2U9IiMwZWE1ZTkzMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPGNpcmNsZSBjeD0iNDUwIiBjeT0iMTIwIiByPSIxNiIgZmlsbD0iIzZkMjhkOTMwIiBzdHJva2U9IiM2ZDI4ZDk1MCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHBhdGggZD0iTTQyNSwxNzAgUTQ1MCwxNDUgNDc1LDE3MCIgZmlsbD0iIzZkMjhkOTIwIiBzdHJva2U9IiM2ZDI4ZDk0MCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPGNpcmNsZSBjeD0iNTIwIiBjeT0iMTI1IiByPSIxNCIgZmlsbD0iIzA2ZDZjNzE1IiBzdHJva2U9IiMwNmQ2YzczMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHBhdGggZD0iTTQ5NywxNzAgUTUyMCwxNDggNTQzLDE3MCIgZmlsbD0iIzA2ZDZjNzEwIiBzdHJva2U9IiMwNmQ2YzcyNSIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjwvc3ZnPg==" alt="Workshop">
-        <div class="s-icon" style="background:rgba(236,72,153,.1);">🎓</div>
-        <div class="s-title">Workshops &amp; Schulungen</div>
-        <div class="s-desc">Praxisnahe Halbtags- und Ganztagsworkshops für bis zu 15 Personen, online oder nach Absprache vor Ort.</div>
-        <div class="s-tags"><span class="tag">Vor Ort</span><span class="tag">Halbtag</span><span class="tag">Ganztag</span></div>
-      </div>
-      <div class="s-card reveal" style="--delay: .3s; border-color: rgba(14, 165, 233, 0.2); background: rgba(14, 165, 233, 0.03); transition-delay: 0.4s;">
-        <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2VoMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNmQ2YzciLz48L2xpbmVhckdyYWRpZW50PgogICAgPGZpbHRlciBpZD0iZ2xvdy1laCI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNCIgcmVzdWx0PSJibHVyIi8+PGZlTWVyZ2U+PGZlTWVyZ2VOb2RlIGluPSJibHVyIi8+PGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+PC9mZU1lcmdlPjwvZmlsdGVyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzBhMDgxNCIvPgogIDwhLS0gUHVsc2UgbGluZSAtLT4KICA8cG9seWxpbmUgcG9pbnRzPSI0MCwxMDAgMTIwLDEwMCAxNTAsNDAgMTcwLDE2MCAxOTAsMTAwIDI0MCwxMDAgMjYwLDcwIDI4MCwxMzAgMzAwLDEwMCA1NjAsMTAwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ2VoMSkiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI2dsb3ctZWgpIiBvcGFjaXR5PSIwLjciLz4KICA8IS0tIENyb3NzIC0tPgogIDxyZWN0IHg9IjI2MCIgeT0iNjAiIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgcng9IjE2IiBmaWxsPSJ1cmwoI2dlaDEpIiBvcGFjaXR5PSIwLjE1IiBmaWx0ZXI9InVybCgjZ2xvdy1laCkiLz4KICA8cmVjdCB4PSIyODAiIHk9Ijc1IiB3aWR0aD0iNDAiIGhlaWdodD0iNTAiIHJ4PSI2IiBmaWxsPSJ1cmwoI2dlaDEpIiBvcGFjaXR5PSIwLjYiLz4KICA8cmVjdCB4PSIyNjUiIHk9IjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjAiIHJ4PSI2IiBmaWxsPSJ1cmwoI2dlaDEpIiBvcGFjaXR5PSIwLjYiLz4KICA8IS0tIEhlYXJ0IHB1bHNlIGRvdHMgLS0+CiAgPGNpcmNsZSBjeD0iMTUwIiBjeT0iNDAiIHI9IjUiIGZpbGw9IiMwZWE1ZTkiIGZpbHRlcj0idXJsKCNnbG93LWVoKSIvPgogIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE2MCIgcj0iNSIgZmlsbD0iIzA2ZDZjNyIgZmlsdGVyPSJ1cmwoI2dsb3ctZWgpIi8+CiAgPGNpcmNsZSBjeD0iMjYwIiBjeT0iNzAiIHI9IjQiIGZpbGw9IiMwZWE1ZTkiIG9wYWNpdHk9IjAuNyIvPgogIDxjaXJjbGUgY3g9IjI4MCIgY3k9IjEzMCIgcj0iNCIgZmlsbD0iIzA2ZDZjNyIgb3BhY2l0eT0iMC43Ii8+CiAgPCEtLSBMYWJlbHMgLS0+CiAgPHRleHQgeD0iMzAwIiB5PSIxODUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwZWE1ZTk0MCIgZm9udC1zaXplPSIxMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgbGV0dGVyLXNwYWNpbmc9IjMiPkVSU1RFIEhJTEZFIEbDnFIgSkVERVJNQU5OPC90ZXh0Pgo8L3N2Zz4=" alt="Erste Hilfe">
-        <div class="s-icon" style="background:rgba(14,165,233,.12);">🚑</div>
-        <div class="s-title">Erste Hilfe für Jedermann</div>
-        <div class="s-desc">KI-App als Einsatzleiter im Notfall - Audio &amp; visuell Schritt für Schritt bis der Rettungswagen eintrifft.</div>
-        <div class="s-tags"><span class="tag-s tag">App · iOS &amp; Android</span><span class="tag-q tag">2026</span></div>
-      </div>
-    </div>
+    <p class="sky-offer-more">Weitere Leistungen: Chatbots, KI-Assistenten und Automatisierung für Content und Marketing.</p>
+    <a class="btn-secondary" href="https://www.skyvai.de/leistungen.html">Alle Leistungen ansehen</a>
   </div>
 </section>
 
@@ -1460,49 +1327,8 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
   </div>
 </section>
 
-<!-- ══ FLAGSHIP ══════════════════════════════ -->
-<section class="project-sec" id="projekte">
-  <div class="container">
-    <div class="reveal" style="margin-bottom:44px;">
-      <span class="eyebrow">Flagship-Projekt 2026</span>
-      <h2 class="sec-title">Mehr als eine Agentur -<br>wir <em>gestalten Zukunft</em></h2>
-    </div>
-    <div class="project-card reveal">
-      <div>
-        <div class="proj-ey">Projekt · Erste Hilfe für Jedermann</div>
-        <h3 class="proj-title">Erste Hilfe<br>für Jedermann<span>KI-Notfall-App · iOS &amp; Android</span></h3>
-        <p class="proj-desc">Im Notfall zählt jede Sekunde. Unsere KI-App übernimmt die Rolle des Einsatzleiters - führt per Sprache und visuell durch jeden Schritt der Ersten Hilfe, bis der Rettungswagen eintrifft.</p>
-        <div class="proj-feat"><div class="proj-feat-icon">🎙️</div>KI-Sprachführung in Echtzeit</div>
-        <div class="proj-feat"><div class="proj-feat-icon">👁️</div>Visuelle Anleitung auf dem Display</div>
-        <div class="proj-feat"><div class="proj-feat-icon">🤖</div>Adaptiver KI-Agent - reagiert auf jede Situation</div>
-        <div class="proj-feat"><div class="proj-feat-icon">📱</div>iOS &amp; Android - kostenloser Download</div>
-        <div style="margin-top:24px;">
-          <a href="https://www.skyvai.de/erstehilfe.html" class="btn-primary">Mehr erfahren →</a>
-        </div>
-      </div>
-      <div class="proj-visual">
-        <div class="proj-vis-card">
-          <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2VoMSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZWE1ZTkiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNmQ2YzciLz48L2xpbmVhckdyYWRpZW50PgogICAgPGZpbHRlciBpZD0iZ2xvdy1laCI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNCIgcmVzdWx0PSJibHVyIi8+PGZlTWVyZ2U+PGZlTWVyZ2VOb2RlIGluPSJibHVyIi8+PGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+PC9mZU1lcmdlPjwvZmlsdGVyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzBhMDgxNCIvPgogIDwhLS0gUHVsc2UgbGluZSAtLT4KICA8cG9seWxpbmUgcG9pbnRzPSI0MCwxMDAgMTIwLDEwMCAxNTAsNDAgMTcwLDE2MCAxOTAsMTAwIDI0MCwxMDAgMjYwLDcwIDI4MCwxMzAgMzAwLDEwMCA1NjAsMTAwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ2VoMSkiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI2dsb3ctZWgpIiBvcGFjaXR5PSIwLjciLz4KICA8IS0tIENyb3NzIC0tPgogIDxyZWN0IHg9IjI2MCIgeT0iNjAiIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgcng9IjE2IiBmaWxsPSJ1cmwoI2dlaDEpIiBvcGFjaXR5PSIwLjE1IiBmaWx0ZXI9InVybCgjZ2xvdy1laCkiLz4KICA8cmVjdCB4PSIyODAiIHk9Ijc1IiB3aWR0aD0iNDAiIGhlaWdodD0iNTAiIHJ4PSI2IiBmaWxsPSJ1cmwoI2dlaDEpIiBvcGFjaXR5PSIwLjYiLz4KICA8cmVjdCB4PSIyNjUiIHk9IjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjAiIHJ4PSI2IiBmaWxsPSJ1cmwoI2dlaDEpIiBvcGFjaXR5PSIwLjYiLz4KICA8IS0tIEhlYXJ0IHB1bHNlIGRvdHMgLS0+CiAgPGNpcmNsZSBjeD0iMTUwIiBjeT0iNDAiIHI9IjUiIGZpbGw9IiMwZWE1ZTkiIGZpbHRlcj0idXJsKCNnbG93LWVoKSIvPgogIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE2MCIgcj0iNSIgZmlsbD0iIzA2ZDZjNyIgZmlsdGVyPSJ1cmwoI2dsb3ctZWgpIi8+CiAgPGNpcmNsZSBjeD0iMjYwIiBjeT0iNzAiIHI9IjQiIGZpbGw9IiMwZWE1ZTkiIG9wYWNpdHk9IjAuNyIvPgogIDxjaXJjbGUgY3g9IjI4MCIgY3k9IjEzMCIgcj0iNCIgZmlsbD0iIzA2ZDZjNyIgb3BhY2l0eT0iMC43Ii8+CiAgPCEtLSBMYWJlbHMgLS0+CiAgPHRleHQgeD0iMzAwIiB5PSIxODUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwZWE1ZTk0MCIgZm9udC1zaXplPSIxMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgbGV0dGVyLXNwYWNpbmc9IjMiPkVSU1RFIEhJTEZFIEbDnFIgSkVERVJNQU5OPC90ZXh0Pgo8L3N2Zz4=" alt="Erste Hilfe App">
-          <div class="proj-vis-inner">
-            <div class="proj-stat-grid">
-              <div class="proj-stat"><div class="proj-stat-num">3,5M</div><div class="proj-stat-lbl">KMU in DE</div></div>
-              <div class="proj-stat"><div class="proj-stat-num">10 Min</div><div class="proj-stat-lbl">Rettungszeit</div></div>
-              <div class="proj-stat"><div class="proj-stat-num">Q3</div><div class="proj-stat-lbl">Launch 2026</div></div>
-              <div class="proj-stat"><div class="proj-stat-num">iOS+</div><div class="proj-stat-lbl">Android</div></div>
-            </div>
-          </div>
-        </div>
-        <div class="proj-vis-card">
-          <div class="proj-vis-inner">
-            <div style="font-family:&#39;DM Mono&#39;,monospace;font-size:10px;color:var(--sl);letter-spacing:2px;margin-bottom:14px;">ROADMAP</div>
-            <div class="tl-item"><div class="tl-dot">1</div><div><div class="tl-phase">Q1–Q2 2026 · AKTUELL</div><div class="tl-text">MVP-Entwicklung, KI-Agent, Audio-Modul, UX</div></div></div>
-            <div class="tl-item"><div class="tl-dot">2</div><div><div class="tl-phase">Q3 2026 · BETA</div><div class="tl-text">500 Beta-Nutzer, Rettungsdienst-Kooperation NRW</div></div></div>
-            <div class="tl-item" style="margin-bottom:0"><div class="tl-dot">3</div><div><div class="tl-phase">Q4 2026 · LAUNCH</div><div class="tl-text">App Store + Google Play, DE/EN</div></div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<section id="projekte" class="sky-secondary-project" aria-label="Weitere Projekte">
+  <div class="container"><a href="https://www.skyvai.de/erstehilfe.html">Weitere Projekte: Erste Hilfe für Jedermann</a></div>
 </section>
 
 <!-- ══ CTA ════════════════════════════════════ -->
@@ -1557,7 +1383,7 @@ footer{background:var(--ink);border-top:1px solid var(--bd);padding:56px 40px 36
       <h4>Unternehmen</h4>
       <ul>
         <li><a href="https://www.skyvai.de/index.html">Startseite</a></li>
-        <li><a href="https://www.skyvai.de/erstehilfe.html">Flagship-App</a></li>
+        <li><a href="https://www.skyvai.de/erstehilfe.html">Erste Hilfe App</a></li>
         <li><a href="https://www.skyvai.de/impressum.html">Impressum</a></li>
         <li><a href="https://www.skyvai.de/datenschutz.html">Datenschutz</a></li>
       </ul>
@@ -1662,41 +1488,7 @@ function toggleFaq(el) {
   if (!isOpen) item.classList.add('open');
 }
 </script>
-<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-
-<script>
-function syncParticleMotion() {
-  if (typeof particlesJS !== 'function') return;
-  const engine = window.pJSDom.find(entry => entry.pJS.canvas.el.parentElement?.id === 'particles')?.pJS;
-  if (engine) {
-    const move = !reduceMotion.matches;
-    if (engine.particles.move.enable === move) return;
-    engine.particles.move.enable = move;
-    if (move) engine.fn.vendors.draw();
-    else cancelAnimationFrame(engine.fn.drawAnimFrame);
-    return;
-  }
-  if (reduceMotion.matches) return;
-  particlesJS("particles", {
-    "particles": {
-      "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
-      "size": { "value": 2 },
-      "color": { "value": "#6d28d9" },
-      "opacity": { "value": 0.5 },
-      "line_linked": {
-        "enable": true,
-        "color": "#6d28d9",
-        "opacity": 0.25,
-        "distance": 150
-      },
-      "move": { "speed": 1 }
-    },
-    "retina_detect": true
-  });
-}
-syncParticleMotion();
-reduceMotion.addEventListener('change', syncParticleMotion);
-</script>
+<script defer src="/skyvai-home.js"></script>
    
 <!-- ═══════════════════════════════════════════
      JAN — SkyvAI KI-Assistent Widget
