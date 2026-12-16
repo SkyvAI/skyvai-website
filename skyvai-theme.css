@@ -101,3 +101,10 @@ body .feat-text h2{hyphens:auto;overflow-wrap:anywhere}
 /* The archive's glow spans the viewport without widening its reading column. */
 body .blog-hero{max-width:none;background:radial-gradient(ellipse at 64% 0%,#2b1d4d,transparent 71%)}
 body .blog-hero h1{max-width:720px;margin-inline:auto}
+
+/* Einheitliche Typografie auf allen Seiten. Vorgabe ist die Startseite: Fliesstext 16px mit Zeilenhoehe 1.6. */
+html body{font-size:16px;line-height:1.6}
+body :is(p,li,td,th,dd,dt){font-size:16px!important;line-height:1.6!important}
+body :is(nav,header,footer) :is(p,li){font-size:13px!important;line-height:1.5!important}
+body :is(main,article,section,.container) :is(small,.archive-date,.article-meta,.meta-text,.stat-label,figcaption){font-size:13px;line-height:1.5}
+body:not(.sky-home) :is(h1,.article-title,.article-h1,.hero-h1,.page-title){font-size:clamp(30px,5vw,52px)!important;line-height:1.1!important}
